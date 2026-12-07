@@ -13,9 +13,9 @@
       <div class="wrap nav-inner">
         <a class="brand" href="#top"><span></span>Wahid Rochman</a>
         <nav class="nav-links">
-          <a href="#what">What I do</a>
+          <a href="#what">Work</a>
           <a href="#stack">Stack</a>
-          <a href="#work">Work</a>
+          <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
         </nav>
       </div>
@@ -25,15 +25,17 @@
       <section class="hero">
         <div>
           <span class="eyebrow"><i></i>Tech Lead · Telco Industries</span>
-          <h1>Building internal platforms that <em>run where the network is.</em></h1>
+          <h1>Internal platforms that <em>run where the network is.</em></h1>
           <p>
-            I lead a five-person team delivering internal automation for a telco: from requirements and architecture
-            through sprints, UAT, and go-live. Current roadmap: <strong>25 internal applications</strong>.
+            I lead a five-person team delivering internal automation for a telco: requirements, architecture,
+            sprints, UAT, go-live. Current roadmap: <strong>25 internal applications</strong>, on-premise and air-gapped.
           </p>
-          <p>
-            Work happens on-premise and air-gapped, so the stack favours what can be deployed and operated
-            without internet access.
-          </p>
+          <div class="facts">
+            <div class="fact"><b>25</b><span>apps roadmap</span></div>
+            <div class="fact"><b>5</b><span>person team</span></div>
+            <div class="fact"><b>2 wk</b><span>sprint cycle</span></div>
+            <div class="fact"><b>0</b><span>internet access</span></div>
+          </div>
           <div class="cta">
             <a class="btn btn-primary" href="#contact">Get in touch</a>
             <a class="btn btn-ghost" href="resume/curriculum_vitae_WRN.pdf">Download CV</a>
@@ -47,95 +49,87 @@
       <section id="what" class="reveal">
         <div class="sec-head">
           <h2>What I do</h2>
-          <p>Scope it, design it, build it, hand it over.</p>
+          <p>Scope, design, build, hand over</p>
         </div>
-        <div class="cards">
-          <article class="card">
+        <div class="rows">
+          <div class="row">
             <span class="num">01</span>
             <h3>Architecture &amp; integration</h3>
-            <p>System design, data flow, and integration with existing internal systems. Security review, including identity gaps for vendor and outsourced users.</p>
-          </article>
-          <article class="card">
+            <p>System design, data flow, integration with existing internal systems. Security review, including identity gaps for vendor and outsourced users.</p>
+          </div>
+          <div class="row">
             <span class="num">02</span>
             <h3>Backend &amp; API engineering</h3>
-            <p>REST APIs and services in NestJS and FastAPI. Query optimisation on MariaDB and MySQL, with composite indexes and correlated subqueries.</p>
-          </article>
-          <article class="card">
+            <p>REST APIs in NestJS and FastAPI. Query tuning on MariaDB and MySQL: composite indexes, correlated subqueries, no full table scans.</p>
+          </div>
+          <div class="row">
             <span class="num">03</span>
             <h3>CI/CD &amp; infrastructure</h3>
-            <p>Jenkins and Drone pipelines, or Bash and Ansible over SSH. Docker and firewall rules on the DOCKER-USER chain.</p>
-          </article>
-          <article class="card">
+            <p>Jenkins and Drone pipelines, or Bash and Ansible over SSH. Docker, plus firewall rules on the DOCKER-USER chain.</p>
+          </div>
+          <div class="row">
             <span class="num">04</span>
             <h3>Delivery &amp; leadership</h3>
-            <p>Gated Agile: requirements sign-off, two-week sprints, strict UAT. MVP scoping and T-shirt sizing for tight timelines.</p>
-          </article>
+            <p>Gated Agile: requirements sign-off, two-week sprints, strict UAT. MVP scoping and T-shirt sizing against tight timelines.</p>
+          </div>
         </div>
       </section>
 
       <section id="stack" class="reveal">
         <div class="sec-head">
           <h2>Stack</h2>
-          <p>What I use day to day.</p>
+          <p>Day to day</p>
         </div>
-        <div class="stack-groups">
-          <div class="stack-group">
+        <div class="stack">
+          <div class="stack-row">
             <h4>Frontend</h4>
-            <div class="chips">
-              <span class="chip">SvelteKit</span><span class="chip">Next.js</span><span class="chip">TypeScript</span>
-            </div>
+            <div class="chips"><span class="chip">SvelteKit</span><span class="chip">Next.js</span><span class="chip">TypeScript</span></div>
           </div>
-          <div class="stack-group">
+          <div class="stack-row">
             <h4>Backend</h4>
-            <div class="chips">
-              <span class="chip">NestJS</span><span class="chip">FastAPI</span><span class="chip">Node.js</span><span class="chip">REST API</span>
-            </div>
+            <div class="chips"><span class="chip">NestJS</span><span class="chip">FastAPI</span><span class="chip">Node.js</span><span class="chip">REST</span></div>
           </div>
-          <div class="stack-group">
+          <div class="stack-row">
             <h4>Data</h4>
-            <div class="chips">
-              <span class="chip">MariaDB</span><span class="chip">MySQL</span><span class="chip">Redis</span><span class="chip">ClickHouse</span><span class="chip">SQL tuning</span>
-            </div>
+            <div class="chips"><span class="chip">MariaDB</span><span class="chip">MySQL</span><span class="chip">Redis</span><span class="chip">ClickHouse</span><span class="chip">SQL tuning</span></div>
           </div>
-          <div class="stack-group">
-            <h4>Infra &amp; ops</h4>
-            <div class="chips">
-              <span class="chip">Docker</span><span class="chip">Jenkins</span><span class="chip">Drone CI</span><span class="chip">Ansible</span><span class="chip">Bash</span><span class="chip">Linux</span>
-            </div>
+          <div class="stack-row">
+            <h4>Infra</h4>
+            <div class="chips"><span class="chip">Docker</span><span class="chip">Jenkins</span><span class="chip">Drone CI</span><span class="chip">Ansible</span><span class="chip">Bash</span><span class="chip">Linux</span></div>
           </div>
         </div>
       </section>
 
-      <section id="work" class="reveal">
+      <section id="projects" class="reveal">
         <div class="sec-head">
           <h2>Selected work</h2>
-          <p>Internal platforms delivered for Telco Industries. Source is private.</p>
+          <p>Source private</p>
         </div>
         <div class="work">
-          <article class="work-item">
+          <div class="work-item">
             <div class="work-thumb"><img src="image/mockup/mockup_bitpred.webp" alt="Coverage mapping platform" /></div>
             <div class="work-body">
               <h3>Coverage mapping platform</h3>
-              <p>Geographic coverage explorer for field and planning teams.</p>
-              <div class="tags"><span>SvelteKit</span><span>Leaflet</span><span>Tile server</span></div>
+              <p>Geographic coverage explorer for field and planning teams. Internal tile server, no external map calls.</p>
             </div>
-          </article>
-          <article class="work-item">
+            <div class="tags"><span>SvelteKit</span><span>Leaflet</span></div>
+          </div>
+          <div class="work-item">
             <div class="work-thumb"><img src="image/mockup/mockup_dasinan.webp" alt="Alarm and incident automation" /></div>
             <div class="work-body">
               <h3>Alarm &amp; incident automation</h3>
-              <p>Pipeline that turns network alarms into tracked incidents, with retry and deduplication.</p>
-              <div class="tags"><span>NestJS</span><span>Redis</span><span>MariaDB</span></div>
+              <p>Network alarms turned into tracked incidents, with retry and deduplication.</p>
             </div>
-          </article>
-          <article class="work-item">
+            <div class="tags"><span>NestJS</span><span>Redis</span><span>MariaDB</span></div>
+          </div>
+          <div class="work-item">
             <div class="work-thumb"><img src="image/mockup/mockup_soccer_league.webp" alt="Site operations dashboard" /></div>
             <div class="work-body">
               <h3>Site operations dashboard</h3>
               <p>Power and generator status per site, with downtime history and alerting.</p>
-              <div class="tags"><span>Next.js</span><span>FastAPI</span><span>MySQL</span></div>
             </div>
-          </article>
+            <div class="tags"><span>Next.js</span><span>FastAPI</span></div>
+          </div>
         </div>
       </section>
 
@@ -143,14 +137,14 @@
         <div class="contact">
           <div>
             <h2>Let's talk.</h2>
-            <p>Architecture review, backend delivery, or a team that needs a lead. Email is the fastest way to reach me.</p>
+            <p>Architecture review, backend delivery, or a team that needs a lead.</p>
             <a class="btn btn-primary" href="mailto:wahidrochman@gmail.com">wahidrochman@gmail.com</a>
           </div>
           <div class="links">
-            <a href="https://www.linkedin.com/in/wahidrn/">LinkedIn <em>in/wahidrn</em></a>
-            <a href="https://www.github.com/banghid/">GitHub <em>banghid</em></a>
-            <a href="https://www.instagram.com/wahidrn/">Instagram <em>wahidrn</em></a>
-            <a href="resume/curriculum_vitae_WRN.pdf">CV <em>PDF</em></a>
+            <a href="https://www.linkedin.com/in/wahidrn/">LinkedIn</a>
+            <a href="https://www.github.com/banghid/">GitHub</a>
+            <a href="https://www.instagram.com/wahidrn/">Instagram</a>
+            <a href="resume/curriculum_vitae_WRN.pdf">CV</a>
           </div>
         </div>
       </section>
@@ -158,15 +152,13 @@
 
     <footer class="wrap">
       <span>© Wahid Rochman</span>
-      <span>Built with plain HTML and CSS.</span>
+      <span>Plain HTML and CSS</span>
     </footer>
 
     <script>
-      // nav border saat scroll, reveal saat masuk viewport, highlight menu aktif
       const nav = document.querySelector(".nav");
       addEventListener("scroll", () => nav.classList.toggle("stuck", scrollY > 8), { passive: true });
-
-      const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && e.target.classList.add("in")), { threshold: 0.12 });
+      const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && e.target.classList.add("in")), { threshold: 0.1 });
       document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
     </script>
   </body>
