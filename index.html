@@ -1,209 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <!-- Required meta tags -->
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Wahid Rochman — Tech Lead. Internal automation platforms, backend engineering, and integration for Telco Industries." />
-
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins" />
+    <meta name="description" content="Wahid Rochman, Tech Lead. Internal automation platforms, backend engineering, and integration for Telco Industries." />
     <link rel="icon" href="image/logo/saved_logo.webp" type="image/icon type" />
-    <link rel="stylesheet" href="css/style_off.css" />
-    <!-- Box icon -->
-    <link href="https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css" rel="stylesheet" />
-    <title>Wahid Rochman — Tech Lead</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Wahid Rochman, Tech Lead</title>
   </head>
-  <body class="bg-darker">
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-transparent">
-      <div class="container-fluid">
-        <a class="navbar-brand" href="#">
-          <img src="image/logo/saved_logo.webp" alt="" width="122" height="73" />
-        </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-          <div class="navbar-nav ms-auto">
-            <a class="nav-link text-center" href="#Home">Home</a>
-            <a class="nav-link text-center" href="#Services">What I Do</a>
-            <a class="nav-link text-center" href="#Skills">Stack</a>
-            <a class="nav-link text-center" href="#Portfolio">Work</a>
-            <a class="nav-link text-center" href="#Contact">Contact</a>
-          </div>
-        </div>
+  <body>
+    <header class="nav" id="top">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#top"><span></span>Wahid Rochman</a>
+        <nav class="nav-links">
+          <a href="#what">What I do</a>
+          <a href="#stack">Stack</a>
+          <a href="#work">Work</a>
+          <a href="#contact">Contact</a>
+        </nav>
       </div>
-    </nav>
-    <!-- end of Navbar -->
+    </header>
 
-    <!-- Section Home -->
-    <section class="container home" id="Home">
-      <div class="row">
-        <div class="col-lg-6">
-          <h2>Hello, I'm Wahid</h2>
-          <p class="lead">
-            Tech Lead for internal automation in Telco Industries. I build and ship internal platforms end to end — from requirements and
-            architecture through delivery — leading a team of five toward a roadmap of 25 internal applications. My focus: backend
-            engineering, system integration, and operations that keep running inside restricted, on-premise networks.
-          </p>
-          <p class="lead">
-            I work in a gated delivery model: requirements and design signed off first, two-week sprints for development, strict UAT before
-            go-live. Most of what I build is never public — it runs where the network is and the users are.
-          </p>
-          <div class="mini-contact">
-            <p>Social media</p>
-            <div>
-              <a href="https://www.linkedin.com/in/wahidrn/"><box-icon type="logo" size="md" name="linkedin" color="#000" animation="tada-hover"></box-icon></a>
-              <a href="https://www.instagram.com/wahidrn/"><box-icon type="logo" size="md" name="instagram" color="#000" animation="tada-hover"></box-icon></a>
-              <a href="https://www.facebook.com/banghid/"><box-icon type="logo" size="md" name="facebook" color="#000" animation="tada-hover"></box-icon></a>
-              <a href="https://www.github.com/banghid/"><box-icon type="logo" size="md" name="github" color="#000" animation="tada-hover"></box-icon></a>
-            </div>
-
-            <a class="cv-link" href="resume/curriculum_vitae_WRN.pdf"><u>Download My CV here</u></a>
-          </div>
-        </div>
-        <div class="col-lg-5 offset-lg-1 text-center">
-          <img src="image/profile/all_bg_profile.webp" alt="wahidrn" width="100%" />
-        </div>
-      </div>
-    </section>
-    <!-- end of Section Home -->
-
-    <!-- Section Services -->
-    <section class="container services" id="Services">
-      <h5>What I do</h5>
-      <div class="row services-icon shadow-lg">
-        <div class="col-lg-3 col-md-6 col-sm-6">
-          <div class="card text-center">
-            <img src="image/illustration/illust_backend_png.png" alt="architecture" />
-            <p>
-              Architecture &amp; <br />
-              Integration
-            </p>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6 col-sm-6">
-          <div class="card">
-            <img src="image/illustration/illust_fulstack_png.png" alt="backend" />
-            <p>
-              Backend &amp; API <br />
-              Engineering
-            </p>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6 col-sm-6">
-          <div class="card">
-            <img src="image/illustration/illust_webdec_png.png" alt="infra" />
-            <p>
-              CI/CD &amp; <br />
-              Infrastructure
-            </p>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-6 col-sm-6">
-          <div class="card">
-            <img src="image/illustration/illust_mobdev_png.png" alt="leadership" />
-            <p>
-              Technical <br />
-              Leadership
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- end of Section Services -->
-
-    <!-- Section Skills -->
-    <section class="container skills" id="Skills">
-      <h5>Stack I work with</h5>
-      <div>
-        <span class="skill-tag">TypeScript</span>
-        <span class="skill-tag">NestJS</span>
-        <span class="skill-tag">Node.js</span>
-        <span class="skill-tag">SvelteKit</span>
-        <span class="skill-tag">Next.js</span>
-        <span class="skill-tag">FastAPI</span>
-        <span class="skill-tag">Python</span>
-        <span class="skill-tag">Redis</span>
-        <span class="skill-tag">MariaDB</span>
-        <span class="skill-tag">MySQL</span>
-        <span class="skill-tag">ClickHouse</span>
-        <span class="skill-tag">SQL Tuning</span>
-        <span class="skill-tag">Docker</span>
-        <span class="skill-tag">Jenkins</span>
-        <span class="skill-tag">Drone CI</span>
-        <span class="skill-tag">Ansible</span>
-        <span class="skill-tag">Bash</span>
-        <span class="skill-tag">Linux</span>
-        <span class="skill-tag">REST API</span>
-        <span class="skill-tag">System Design</span>
-      </div>
-    </section>
-    <!-- end of Section Skills -->
-
-    <!-- Section Portfolio -->
-    <section class="container portfolio" id="Portfolio">
-      <h5>Selected work</h5>
-      <p class="lead">Internal platforms delivered for Telco Industries. Repositories are private.</p>
-      <div class="row">
-        <div class="card shadow-lg col-lg-3">
-          <img src="image/mockup/mockup_bitpred.webp" class="card-img-top" alt="coverage_map" width="353" height="213" />
-          <div class="card-body">
-            <p class="card-text">
-              <b>Coverage Mapping Platform</b><br />
-              Geographic coverage explorer for field and planning teams. SvelteKit + Leaflet, served from an internal tile server.
-            </p>
-          </div>
-        </div>
-        <div class="card shadow-lg col-lg-3">
-          <img src="image/mockup/mockup_dasinan.webp" class="card-img-top" alt="alarm_automation" width="353" height="213" />
-          <div class="card-body">
-            <p class="card-text">
-              <b>Alarm &amp; Incident Automation</b><br />
-              Event pipeline that turns network alarms into tracked incidents, with retry and deduplication.
-            </p>
-          </div>
-        </div>
-        <div class="card shadow-lg col-lg-3">
-          <img src="image/mockup/mockup_soccer_league.webp" class="card-img-top" alt="ops_dashboard" width="353" height="213" />
-          <div class="card-body">
-            <p class="card-text">
-              <b>Site Operations Dashboard</b><br />
-              Power and generator monitoring per site, with downtime history and alerting for the operations team.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- end of Section Portfolio -->
-
-    <!-- Section Contact -->
-    <section class="container shadow-lg" id="Contact">
-      <div class="col-md-12">
-        <h5>Find me @</h5>
+    <main class="wrap">
+      <section class="hero">
         <div>
-          <a href="https://www.linkedin.com/in/wahidrn/"><box-icon type="logo" size="md" name="linkedin" color="#e9edde" animation="tada-hover"></box-icon></a>
-          <a href="https://www.instagram.com/wahidrn/"><box-icon type="logo" size="md" name="instagram" color="#e9edde" animation="tada-hover"></box-icon></a>
-          <a href="https://www.facebook.com/banghid/"><box-icon type="logo" size="md" name="facebook" color="#e9edde" animation="tada-hover"></box-icon></a>
-          <a href="https://www.github.com/banghid/"><box-icon type="logo" size="md" name="github" color="#e9edde" animation="tada-hover"></box-icon></a>
+          <span class="eyebrow"><i></i>Tech Lead · Telco Industries</span>
+          <h1>Building internal platforms that <em>run where the network is.</em></h1>
+          <p>
+            I lead a five-person team delivering internal automation for a telco: from requirements and architecture
+            through sprints, UAT, and go-live. Current roadmap: <strong>25 internal applications</strong>.
+          </p>
+          <p>
+            Work happens on-premise and air-gapped, so the stack favours what can be deployed and operated
+            without internet access.
+          </p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#contact">Get in touch</a>
+            <a class="btn btn-ghost" href="resume/curriculum_vitae_WRN.pdf">Download CV</a>
+          </div>
         </div>
-        <br />
-        <p>Or leave me a message here:</p>
-        <div class="container message-form" onclick="window.location='mailto:wahidrochman@gmail.com'"></div>
-      </div>
-    </section>
-    <!-- end of Section Contact -->
+        <div class="hero-photo">
+          <img src="image/profile/all_bg_profile.webp" alt="Wahid Rochman" />
+        </div>
+      </section>
 
-    <!-- Section Footer -->
-    <section class="text-center footer">
-      <p>Copyright @WahidRochman built with Bootstrap 5</p>
-    </section>
-    <!-- end of Section Footer -->
+      <section id="what" class="reveal">
+        <div class="sec-head">
+          <h2>What I do</h2>
+          <p>Scope it, design it, build it, hand it over.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="num">01</span>
+            <h3>Architecture &amp; integration</h3>
+            <p>System design, data flow, and integration with existing internal systems. Security review, including identity gaps for vendor and outsourced users.</p>
+          </article>
+          <article class="card">
+            <span class="num">02</span>
+            <h3>Backend &amp; API engineering</h3>
+            <p>REST APIs and services in NestJS and FastAPI. Query optimisation on MariaDB and MySQL, with composite indexes and correlated subqueries.</p>
+          </article>
+          <article class="card">
+            <span class="num">03</span>
+            <h3>CI/CD &amp; infrastructure</h3>
+            <p>Jenkins and Drone pipelines, or Bash and Ansible over SSH. Docker and firewall rules on the DOCKER-USER chain.</p>
+          </article>
+          <article class="card">
+            <span class="num">04</span>
+            <h3>Delivery &amp; leadership</h3>
+            <p>Gated Agile: requirements sign-off, two-week sprints, strict UAT. MVP scoping and T-shirt sizing for tight timelines.</p>
+          </article>
+        </div>
+      </section>
 
-    <!-- Scripts -->
-    <script src="https://unpkg.com/boxicons@2.1.1/dist/boxicons.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+      <section id="stack" class="reveal">
+        <div class="sec-head">
+          <h2>Stack</h2>
+          <p>What I use day to day.</p>
+        </div>
+        <div class="stack-groups">
+          <div class="stack-group">
+            <h4>Frontend</h4>
+            <div class="chips">
+              <span class="chip">SvelteKit</span><span class="chip">Next.js</span><span class="chip">TypeScript</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <h4>Backend</h4>
+            <div class="chips">
+              <span class="chip">NestJS</span><span class="chip">FastAPI</span><span class="chip">Node.js</span><span class="chip">REST API</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <h4>Data</h4>
+            <div class="chips">
+              <span class="chip">MariaDB</span><span class="chip">MySQL</span><span class="chip">Redis</span><span class="chip">ClickHouse</span><span class="chip">SQL tuning</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <h4>Infra &amp; ops</h4>
+            <div class="chips">
+              <span class="chip">Docker</span><span class="chip">Jenkins</span><span class="chip">Drone CI</span><span class="chip">Ansible</span><span class="chip">Bash</span><span class="chip">Linux</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="reveal">
+        <div class="sec-head">
+          <h2>Selected work</h2>
+          <p>Internal platforms delivered for Telco Industries. Source is private.</p>
+        </div>
+        <div class="work">
+          <article class="work-item">
+            <div class="work-thumb"><img src="image/mockup/mockup_bitpred.webp" alt="Coverage mapping platform" /></div>
+            <div class="work-body">
+              <h3>Coverage mapping platform</h3>
+              <p>Geographic coverage explorer for field and planning teams.</p>
+              <div class="tags"><span>SvelteKit</span><span>Leaflet</span><span>Tile server</span></div>
+            </div>
+          </article>
+          <article class="work-item">
+            <div class="work-thumb"><img src="image/mockup/mockup_dasinan.webp" alt="Alarm and incident automation" /></div>
+            <div class="work-body">
+              <h3>Alarm &amp; incident automation</h3>
+              <p>Pipeline that turns network alarms into tracked incidents, with retry and deduplication.</p>
+              <div class="tags"><span>NestJS</span><span>Redis</span><span>MariaDB</span></div>
+            </div>
+          </article>
+          <article class="work-item">
+            <div class="work-thumb"><img src="image/mockup/mockup_soccer_league.webp" alt="Site operations dashboard" /></div>
+            <div class="work-body">
+              <h3>Site operations dashboard</h3>
+              <p>Power and generator status per site, with downtime history and alerting.</p>
+              <div class="tags"><span>Next.js</span><span>FastAPI</span><span>MySQL</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="reveal">
+        <div class="contact">
+          <div>
+            <h2>Let's talk.</h2>
+            <p>Architecture review, backend delivery, or a team that needs a lead. Email is the fastest way to reach me.</p>
+            <a class="btn btn-primary" href="mailto:wahidrochman@gmail.com">wahidrochman@gmail.com</a>
+          </div>
+          <div class="links">
+            <a href="https://www.linkedin.com/in/wahidrn/">LinkedIn <em>in/wahidrn</em></a>
+            <a href="https://www.github.com/banghid/">GitHub <em>banghid</em></a>
+            <a href="https://www.instagram.com/wahidrn/">Instagram <em>wahidrn</em></a>
+            <a href="resume/curriculum_vitae_WRN.pdf">CV <em>PDF</em></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap">
+      <span>© Wahid Rochman</span>
+      <span>Built with plain HTML and CSS.</span>
+    </footer>
+
+    <script>
+      // nav border saat scroll, reveal saat masuk viewport, highlight menu aktif
+      const nav = document.querySelector(".nav");
+      addEventListener("scroll", () => nav.classList.toggle("stuck", scrollY > 8), { passive: true });
+
+      const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && e.target.classList.add("in")), { threshold: 0.12 });
+      document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+    </script>
   </body>
 </html>
