@@ -147,30 +147,7 @@ h1 em {
 }
 .hero p strong { color: var(--text); font-weight: 600; }
 
-/* strip metrik — padat, bukan kartu besar */
-.facts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 2rem;
-  margin: 1.5rem 0 1.7rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--line-soft);
-}
-.fact b {
-  display: block;
-  font-size: 1.18rem;
-  font-weight: 650;
-  letter-spacing: -.02em;
-  font-variant-numeric: tabular-nums;
-}
-.fact span {
-  font-size: .69rem;
-  text-transform: uppercase;
-  letter-spacing: .1em;
-  color: var(--dim);
-}
-
-.cta { display: flex; flex-wrap: wrap; gap: .6rem; }
+.cta { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.55rem; }
 .btn {
   display: inline-flex;
   align-items: center;
